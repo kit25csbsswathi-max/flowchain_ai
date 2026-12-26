@@ -1,0 +1,6 @@
+{
+  "name": "FlowChain AI",
+  "description": "Browser-based traffic simulation demonstrating predictive congestion forecasting (moving average + trend), A* emergency routing, and priority green-wave signal preemption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

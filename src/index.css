@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #090e1a;
+  --color-surface: #0f1624;
+  --color-surface-hover: #162033;
+  --color-line: #1e2b42;
+  --color-ink: #e6edf7;
+  --color-ink-muted: #8b9bb5;
+  --color-corridor: #38bdf8;
+  --color-flow-free: #22c55e;
+  --color-flow-mod: #f59e0b;
+  --color-flow-high: #ef4444;
+  --color-flow-slow: #fb923c;
+  --color-prio-critical: #f43f5e;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #090e1a;
+    color: #e6edf7;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Subtle dark scrollbars for control-room panels */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #24334d #0b111e;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #0b111e;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #24334d;
+    border-radius: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
